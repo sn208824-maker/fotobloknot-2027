@@ -1,0 +1,20 @@
+{
+  "name": "Фотоблокнот 2027: Ловлю моменты. 1 день — 1 кадр",
+  "short_name": "Фотоблокнот",
+  "description": "Уютный фотоблокнот: один день — один кадр. Хранение на устройстве, печать A4 и A5.",
+  "lang": "ru",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF8F3",
+  "theme_color": "#C86D3B",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
